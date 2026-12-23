@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Store Connect"
+  short_description: "Draft localized listings and audit App Store screenshots"
+  default_prompt: "Use $app-store-connect to prepare my product page and check screenshots against Apple’s requirements."

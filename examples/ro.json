@@ -1,0 +1,11 @@
+{
+  "release": "update",
+  "name": "Fir de drum",
+  "subtitle": "Planifică excursii pe zile",
+  "promotional_text": "Mută o oprire pe altă zi fără să refaci itinerarul.",
+  "description": "Adună locurile pe care vrei să le vizitezi și împarte-le pe zile.\n\n• Salvează locuri pe hartă.\n• Schimbă ordinea opririlor.\n• Trimite planul prietenilor printr-un link.",
+  "keywords": "vacanță,hartă,itinerar,călătorii,obiective turistice",
+  "whats_new": "Acum poți muta o oprire direct din programul zilei. Selectează oprirea și alege „Mută în altă zi”.",
+  "support_url": "https://example.org/ro/contact",
+  "privacy_url": "https://example.org/ro/confidentialitate"
+}
